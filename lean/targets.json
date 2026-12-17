@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011835-AB2C-FourNinthsIsAWeakDensityJumpForThreeUniformHypergraphs",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "20aae8f493bb9113367772c9ba4e552ac0018dd93768306c185c726ef4800680",
+      "source": {
+        "revision": "61ceb8ca58b0771650ff318849263c84cb7432c6",
+        "path": "README.md",
+        "sha256": "0211207ea4a00b672c94caa1d0ce668fe4b661118296691c409b652c23c19c56",
+        "authors": [
+          "Benedict Randall Shaw"
+        ],
+        "locator": "Question 4.4, Section 4, printed page 14.",
+        "prior_credit": "Benedict Randall Shaw posed Question 4.4 in 2025. Xizhi Liu and Dhruv Mubayi answered it negatively in Theorem 1.1 of their 2026 preprint."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is the density \\(4/9\\) in the weak-jump set \\(A_3\\) for three-uniform hypergraphs?",
+          "title": "Is the density of four ninths a weak jump for three-uniform hypergraphs?",
+          "value": "This records an exact excluded density in the weak-jump problem and provides a precise target for formalizing the written disproof."
+        },
+        "zh": {
+          "statement": "密度 \\(4/9\\) 是否属于三均匀超图的弱跳跃集合 \\(A_3\\)？",
+          "title": "九分之四是三均匀超图的弱密度跳跃值吗？",
+          "value": "该命题对应弱跳跃问题中一个可明确排除的密度，为形式化现有书面否证提供精确目标。"
+        }
+      }
+    }
+  }
 }
